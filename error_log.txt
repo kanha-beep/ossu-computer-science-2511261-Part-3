@@ -1,0 +1,3 @@
+
+[2026-03-31 20:53:32] ERROR in fetch_products: ConnectionError — Connection failed. Please check your internet.
+[2026-03-31 20:53:33] ERROR in lookup_product: HTTPError — 404 Not Found for product ID 999
